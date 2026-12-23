@@ -1,0 +1,9 @@
+FairFusion
+
+Qian Chen et al., ICDE 2024, pp. 2231–2244.
+https://doi.org/10.1109/ICDE60146.2024.00177
+
+Adapted from code by yyyanbj, revision 5f4806eb3fb75cf26f4bb22610500f7964edfd26.
+This version implements FairFusion for two multilayer perceptrons and adds
+a synthetic example. The original project acknowledges MEDFAIR (ys-zong/MEDFAIR)
+and OTFusion (sidak/otfusion).

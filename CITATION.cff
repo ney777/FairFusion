@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "FairFusion"
+message: "Please cite Qian Chen et al., ICDE 2024, https://doi.org/10.1109/ICDE60146.2024.00177."
+type: software
+authors:
+  - name: "FairFusion contributors"
+repository-code: "https://github.com/ney777/FairFusion"
+license: Apache-2.0
