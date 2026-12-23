@@ -2,6 +2,8 @@
 
 FairFusion aligns two neural networks by optimal transport and applies adaptive Gaussian noise before alignment and after fusion. NSGA-II selects the fusion ratio and two privacy budgets by balancing parameter overlap, AUC loss and subgroup fairness.
 
+We are currently extending FairFusion and preparing the full implementation.
+
 ## Example
 
 Train two MLPs on synthetic data and evaluate the five models selected from the final population. Requires Python 3.10+.
